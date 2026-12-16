@@ -282,3 +282,34 @@ footer {
     cursor: pointer;
     font-size: 16px;
 }
+/* Login Page */
+
+.login-box {
+    background: white;
+    width: 350px;
+    margin: 100px auto;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 0 10px gray;
+}
+
+.login-box h1 {
+    color: darkgreen;
+}
+
+.login-box input {
+    width: 90%;
+    padding: 12px;
+    margin: 10px;
+    box-sizing: border-box;
+}
+
+.login-box button {
+    background: green;
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
