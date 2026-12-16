@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Nutrition Awareness</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>🥗 Diet and Nutrition Awareness</h1>
+    <h2>For Anganwadi Children</h2>
+    <p>Eat Healthy, Stay Healthy!</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#food">Healthy Food</a>
+    <a href="#tips">Nutrition Tips</a>
+    <a href="#health">Health</a>
+    <a href="#quiz">Nutrition Quiz</a>
+    <a href="#contact">Contact Us</a>
+    <a href="/messages">View Messages</a>
+</nav>
+
+<section id="home">
+
+    <div class="welcome-banner">
+
+        <div class="welcome-text">
+            <h1>Welcome to Nutrition World! 🥗</h1>
+
+            <h2>Eat Healthy, Grow Strong!</h2>
+
+            <p>
+                Learn about healthy foods, good eating habits
+                and how to stay fit and active.
+            </p>
+
+            <a href="#food" class="explore-btn">
+                Explore Healthy Foods
+            </a>
+        </div>
+
+        <div class="welcome-image">
+            <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=600"
+                 alt="Healthy nutritious food">
+        </div>
+
+    </div>
+
+</section>
+
+<section id="food">
+    <h2>Healthy Foods</h2>
+    <div class="food">
+
+    <div class="food-card">
+        <img src="https://images.unsplash.com/photo-1610832958506-aa56368176cf?w=400">
+        <h3>🍎 Fruits</h3>
+        <p>Eat fresh fruits daily.</p>
+    </div>
+
+    <div class="food-card">
+        <img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?w=400">
+        <h3>🥕 Vegetables</h3>
+        <p>Eat green vegetables.</p>
+    </div>
+
+    <div class="food-card">
+        <img src="https://images.unsplash.com/photo-1563636619-e9143da7973b?w=400">
+        <h3>🥛 Milk</h3>
+        <p>Drink milk every day.</p>
+    </div>
+
+    <div class="food-card">
+        <img src="https://images.unsplash.com/photo-1518569656558-1f25e69d93d7?w=400">
+        <h3>🥚 Eggs</h3>
+        <p>Eat protein-rich foods.</p>
+    </div>
+
+</div>
+</section>
+<section id="comparison">
+
+    <h2>Healthy Food vs Junk Food</h2>
+
+    <div style="display:grid; grid-template-columns:1fr 1fr; gap:20px; max-width:1000px; margin:auto;"></div>
+
+        <div style="background:#c9ef9a; border:3px solid green; border-radius:20px; padding:20px; text-align:center;"></div>
+            <h3>🥗 Healthy Food</h3>
+            <p>🍎 Fresh Fruits</p>
+            <p>🥕 Vegetables</p>
+            <p>🥛 Milk</p>
+            <p>🥚 Eggs</p>
+            <p>🍚 Rice and Dal</p>
+        </div>
+
+        <div style="background:#ffd19b; border:3px solid orange; border-radius:20px; padding:20px; text-align:center;"></div>
+            <h3>🍔 Junk Food</h3>
+            <p>🍟 French Fries</p>
+            <p>🍕 Pizza</p>
+            <p>🍔 Burger</p>
+            <p>🥤 Soft Drinks</p>
+            <p>🍬 Candies</p>
+        </div>
+
+    </div>
+
+    <h3>Choose Healthy Food, Stay Healthy! ❤️</h3>
+
+</section>
+
+<section id="tips">
+    <h2>Nutrition Tips</h2>
+    <p>1. Eat fruits and vegetables daily.</p>
+    <p>2. Drink clean water.</p>
+    <p>3. Eat different nutritious foods.</p>
+    <p>4. Avoid eating too much junk food.</p>
+</section>
+
+<section id="health">
+    <h2>Health and Hygiene</h2>
+    <p>Wash your hands before eating.</p>
+    <p>Keep food and surroundings clean.</p>
+    <p>Eat fresh and properly prepared food.</p>
+</section>
+
+<footer>
+    <h3>Healthy Food = Healthy Children ❤️</h3>
+    <p>Anganwadi Nutrition Awareness Project</p>
+</footer>
+<section id="quiz">
+    <h2>🧠 Nutrition Quiz for Kids</h2>
+    <p>Answer these questions and test your knowledge!</p>
+
+    <div class="question">
+        <h3>1. Which food is healthy?</h3>
+        <label><input type="radio" name="q1" value="wrong"> Pizza</label>
+        <label><input type="radio" name="q1" value="correct"> Apple</label>
+        <label><input type="radio" name="q1" value="wrong"> Burger</label>
+    </div>
+
+    <div class="question">
+        <h3>2. What should we drink every day?</h3>
+        <label><input type="radio" name="q2" value="correct"> Clean Water</label>
+        <label><input type="radio" name="q2" value="wrong"> Soft Drinks</label>
+        <label><input type="radio" name="q2" value="wrong"> Sugary Drinks</label>
+    </div>
+
+    <div class="question">
+        <h3>3. Which food helps us grow?</h3>
+        <label><input type="radio" name="q3" value="wrong"> Candies</label>
+        <label><input type="radio" name="q3" value="correct"> Eggs</label>
+        <label><input type="radio" name="q3" value="wrong"> Chips</label>
+    </div>
+
+    <button onclick="checkQuiz()">Submit Answers</button>
+
+    <h3 id="result"></h3>
+</section>
+<script>
+function checkQuiz() {
+    let score = 0;
+
+    for (let i = 1; i <= 3; i++) {
+        let answer = document.querySelector(
+            'input[name="q' + i + '"]:checked'
+        );
+
+        if (!answer) {
+            document.getElementById("result").innerHTML =
+                "Please answer all questions!";
+            return;
+        }
+
+        if (answer.value === "correct") {
+            score++;
+        }
+    }
+
+    document.getElementById("result").innerHTML =
+        "Your Score: " + score + "/3 🎉";
+}
+</script>
+<section id="contact">
+
+    <h2>📞 Contact Us</h2>
+
+    <p>Have questions? Contact our team!</p>
+
+    <form action="/contact" method="post" class="contact-form">
+
+    <input type="text" name="name"
+           placeholder="Enter Your Name" required>
+
+    <input type="email" name="email"
+           placeholder="Enter Your Email" required>
+
+    <input type="text" name="phone"
+           placeholder="Enter Your Phone Number">
+
+    <textarea name="message"
+              placeholder="Enter Your Message"
+              rows="5" required></textarea>
+
+    <button type="submit">Send Message</button>
+
+</form>
+
+        <input type="text"
+               placeholder="Enter Your Name"
+               required>
+
+        <input type="email"
+               placeholder="Enter Your Email"
+               required>
+
+        <input type="text"
+               placeholder="Enter Your Phone Number">
+
+        <textarea placeholder="Enter Your Message"
+                  rows="5"
+                  required></textarea>
+
+        <button type="submit">Send Message</button>
+
+    </form>
+
+    <p>🥗 Diet and Nutrition Awareness Tool</p>
+    <p>For Anganwadi Children</p>
+
+</section>
+<script>
+document.querySelector(".contact-form")
+.addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    alert("Thank you! Your message has been submitted.");
+
+    this.reset();
+});
+</script>
+
+</body>
+</html>

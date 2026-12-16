@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Contact Messages</title>
+</head>
+<body>
+
+<h1>📩 Contact Messages</h1>
+
+<div th:if="${#lists.isEmpty(messages)}">
+    No messages received yet.
+</div>
+
+<div th:each="msg : ${messages}">
+    <p th:text="${msg}"></p>
+    <hr>
+</div>
+
+<a href="/">Back to Home</a>
+
+</body>
+</html>
